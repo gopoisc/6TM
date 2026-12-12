@@ -7,7 +7,6 @@ partir d'un cahier des charges** avec l'IA de votre choix.
 C'est une application de bureau en Java (Swing). Elle tourne sous Windows, macOS et Linux et
 n'a besoin ni de Cameo ni d'Internet pour ouvrir et modifier un projet.
 
-![Diagramme de blocs internes dans 6TM](docs/images/ibd.png)
 
 > 6TM est un projet indépendant, sans lien avec Dassault Systèmes (Cameo, MagicDraw) ni IBM
 > (Rhapsody). Voir [THIRD-PARTY.md](THIRD-PARTY.md).
