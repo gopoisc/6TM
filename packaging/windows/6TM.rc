@@ -1,0 +1,23 @@
+#include <winver.h>
+1 ICON "6TM.ico"
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION 1,2,0,0
+PRODUCTVERSION 1,2,0,0
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040C04B0"
+    BEGIN
+      VALUE "FileDescription", "6TM - modeleur SysML\0"
+      VALUE "FileVersion", "1.2.0\0"
+      VALUE "InternalName", "6TM\0"
+      VALUE "OriginalFilename", "6TM.exe\0"
+      VALUE "ProductName", "6TM\0"
+      VALUE "ProductVersion", "1.2.0\0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x040C, 1200
+  END
+END

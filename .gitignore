@@ -1,0 +1,9 @@
+build/
+6TM.jar
+dist/
+*.class
+# projets et documents personnels : ne pas publier
+*.mdzip
+*.docx
+*.rpy
+*.rpyx
